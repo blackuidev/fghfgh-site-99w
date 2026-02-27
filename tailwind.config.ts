@@ -12,8 +12,8 @@ export default {
 	theme: {
 		extend: {
 			fontFamily: {
-				// Re-adding the 'inter' font family definition to resolve the error
-				'inter': ['Inter', 'sans-serif']
+				// Defining 'primarylw' to map to the 'Inter' font for consistent usage
+				'primarylw': ['Inter', 'sans-serif']
 			},
 		}
 	}, // The theme now extends the default configuration to include 'font-inter'
